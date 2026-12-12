@@ -3,7 +3,7 @@
 - GitHub Desktop
 - GitHub Mobile
 
-## アカウント
+## 管理
 - 個人
 - オーガナイゼーション
 - エンタープライズ
