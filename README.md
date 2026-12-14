@@ -1,4 +1,21 @@
 # GitHubとは
+## SSH
+```
+$ssh-keygen -t ed25519 -C "メールアドレス"
+id_ed25519
+id_ed25519.pub
+```
+- GitHubにSSH公開鍵を登録
+```
+$cat ~/.ssh/id_ed25519.pub
+```
+- GitHubへの接続確認
+```
+$ssh -t git@github.com
+Hi username! You've successfully authenticated,
+but GitHub does not provide shell access.
+```
+
 ## アプリ
 - GitHub Desktop
 - GitHub Mobile
