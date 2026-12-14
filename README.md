@@ -9,3 +9,13 @@
 - エンタープライズ
 - 外部コラボレーター
 - インターナル
+
+## 入口
+- README
+- LICENSE
+- CONTRIBUTING
+
+## コピー
+- fork
+- clone
+- template
