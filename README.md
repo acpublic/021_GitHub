@@ -36,3 +36,8 @@ but GitHub does not provide shell access.
 - fork
 - clone
 - template
+
+## タスク管理
+- Discussion
+- Issue
+- Pull Request
