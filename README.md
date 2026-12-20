@@ -52,3 +52,7 @@ but GitHub does not provide shell access.
 - Board
 - Table
 - Roadmap
+- custom fields
+- automations
+- Projects Insights
+- repository Insights
