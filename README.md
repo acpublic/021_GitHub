@@ -41,3 +41,9 @@ but GitHub does not provide shell access.
 - Discussion
 - Issue
 - Pull Request
+
+## 開発補助
+- Actions = 自動化
+- Codespaces = クラウド開発環境
+- github.dev = 軽量な編集
+- Copilot = AI ペアプログラマ
