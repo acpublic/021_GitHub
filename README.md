@@ -47,3 +47,8 @@ but GitHub does not provide shell access.
 - Codespaces = クラウド開発環境
 - github.dev = 軽量な編集
 - Copilot = AI ペアプログラマ
+
+## Projects
+- Board
+- Table
+- Roadmap
